@@ -30,3 +30,5 @@ Round 1 — eight candidates, self-scored on specificity / cookability / memorab
 | 8 | Mayo sourdough, cheddar+Gruyère, Dijon, flip once, rest 60s | 186 | 4 | 5 | 3 | Solid but no single unforgettable image |
 
 Round 2 — merged the winners (#3/#6's frico skirt, #1/#8's Dijon and rest, #2's mayo) and trimmed to fit: "mayo" as a verb, dropped filler, then spent the saved characters on a concrete amount ("1/2 cup") and "griddle … per side" for clarity. Final check: one sentence, one line, 199 ≤ 200 characters, every required element present.
+
+Entry program: main.py writes the one-line recipe to /output/entry.txt.
